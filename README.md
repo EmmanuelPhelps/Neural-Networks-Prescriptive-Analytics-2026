@@ -1,9 +1,6 @@
 # Neural-Networks-Prescriptive-Analytics-2026
 An academic project exploring deep learning, neural network architectures, optimisation techniques, and metaheuristic algorithms for predictive and prescriptive analytics.
 
-
-# Neural Networks & Prescriptive Analytics 2026
-
 ## Project Title
 Deep Learning-Based Emergency Ambulance Demand Forecasting and Deployment Optimisation in Dublin
 
