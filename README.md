@@ -25,7 +25,7 @@ This project investigates how neural networks can forecast emergency ambulance d
 ## Project Progress
 - [x] Week 1: Environment setup and GitHub repository
 - [x] Week 2: Initial dataset loading and inspection
-- [ ] Week 2: Exploratory Data Analysis
+- [x] Week 2: Exploratory Data Analysis
 - [ ] Week 3: Data cleaning and feature engineering
 - [ ] Week 4: Neural network development
 - [ ] Week 5: Hyperparameter optimisation
