@@ -1,0 +1,6 @@
+{
+    "hidden_size": 32,
+    "num_layers": 1,
+    "dropout": 0.1216968971838151,
+    "learning_rate": 0.0011207606211860567
+}

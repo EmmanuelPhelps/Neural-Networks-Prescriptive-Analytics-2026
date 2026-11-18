@@ -1,0 +1,14 @@
+{
+    "selected_model": "Original GRU",
+    "selection_metric": "Validation MAE",
+    "validation_mae": 3.294123649597168,
+    "validation_rmse": 4.4541883838624905,
+    "mlp_validation_mae": 3.2984158992767334,
+    "mae_difference": 0.00429224967956543,
+    "sequence_length": 14,
+    "model_path": "models/original_gru_model.pth",
+    "input_scaling_divisor": 50.0,
+    "test_set_used_for_selection": false,
+    "test_set_previously_examined": true,
+    "optimisation_scope": "Hypothetical scenario-based ambulance allocation"
+}

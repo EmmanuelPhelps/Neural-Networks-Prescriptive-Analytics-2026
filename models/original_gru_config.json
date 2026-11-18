@@ -1,0 +1,10 @@
+{
+    "model": "GRU",
+    "input_size": 1,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "sequence_length": 14,
+    "demand_scaling_divisor": 50.0,
+    "validation_mae": 3.294124
+}
