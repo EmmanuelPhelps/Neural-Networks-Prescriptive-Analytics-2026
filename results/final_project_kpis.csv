@@ -1,0 +1,22 @@
+Category,Performance Indicator,Value
+Dataset,Total station areas,14
+Forecasting,Selected model,Original GRU
+Forecasting,Test MAE,3.2273
+Forecasting,Test RMSE,4.3782
+Forecasting,MAE improvement (%),20.3642
+Forecasting,Overall prediction bias,-0.6278
+Forecasting,Predicted daily demand,239.6643
+Optimisation,Hypothetical fleet size,50
+Optimisation,Equal allocation shortfall,63.842
+Optimisation,GA optimal shortfall,4.3086
+Optimisation,SA optimal shortfall,4.3086
+Optimisation,Exact optimal shortfall,4.3086
+Optimisation,Shortfall reduction (%),93.2511
+Optimisation,Demand coverage (%),98.2022
+Efficiency,GA average runtime,1.1981
+Efficiency,SA average runtime,0.3735
+Efficiency,SA runtime reduction (%),68.8257
+Efficiency,SA speedup,3.2078
+Sensitivity,Minimum full-coverage fleet,55
+Sensitivity,Minimum tested full-coverage capacity,6
+Sensitivity,Minimum-one allocation coverage (%),97.7922
