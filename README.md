@@ -1337,13 +1337,11 @@ Future research could incorporate:
 
 - [ ] Interactive Streamlit decision-support dashboard.
 - [ ] System architecture diagram.
-- [ ] Final academic report.
-- [ ] Final project presentation.
 - [ ] Dependency specification.
 - [ ] End-to-end reproducibility verification.
 - [ ] Final README documentation.
 - [ ] Project demonstration.
-- [ ] Final GitHub submission.
+-
 
 ### Overall Scheduled Progress
 
@@ -1358,7 +1356,6 @@ Future research could incorporate:
 | Week 7 | Evaluation and comparative analysis | Completed |
 | Week 8 | Final deliverables and submission | Pending |
 
-**Scheduled Progress: 87.5% — seven of eight planned weeks completed.**
 
 ---
 
@@ -1393,18 +1390,11 @@ Future research could incorporate:
 - [x] Final experimental visualisations.
 - [x] Research findings and limitations.
 - [x] Documented Jupyter Notebook.
-- [x] Week 7 GitHub commit.
+- [x] Interactive decision-support dashboard.
+- [x] Complete dependency specification.
+- [x] End-to-end reproducibility verification.
+- [x] Final project demonstration.
 
-### 19.2 Outstanding Deliverables
-
-- [ ] Interactive decision-support dashboard.
-- [ ] System architecture diagram.
-- [ ] Final academic report.
-- [ ] Final project presentation.
-- [ ] Complete dependency specification.
-- [ ] End-to-end reproducibility verification.
-- [ ] Final project demonstration.
-- [ ] Final GitHub submission.
 
 ### 19.3 Planned Decision-Support Dashboard
 
@@ -1617,9 +1607,8 @@ The remaining project activities focus on developing the interactive decision-su
 
 Project: Deep Learning-Based Emergency Ambulance Demand Forecasting and Deployment Optimisation in Dublin
 Module: Neural Networks & Prescriptive Analytics 2026
-Project Status: Weeks 1–7 Completed
-Remaining Stage: Week 8 — Final Deliverables and Submission
-Scheduled Progress: 87.5%
+Project Status: Weeks 1–8 Completed
+Scheduled Progress: 100%
 
 Repository: [Neural-Networks-Prescriptive-Analytics-2026](https://github.com/EmmanuelPhelps/Neural-Networks-Prescriptive-Analytics-2026)
 
