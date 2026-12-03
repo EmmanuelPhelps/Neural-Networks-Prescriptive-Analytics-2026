@@ -4,9 +4,9 @@
 
 **Deep Learning-Based Emergency Ambulance Demand Forecasting and Deployment Optimisation in Dublin**
 
-**Project Status:** Weeks 1–7 Completed | Week 8 Pending
+**Project Status:** Weeks 1–8 Completed 
 
-**Scheduled Progress:** 87.5%
+**Scheduled Progress:** 100%
 
 ---
 
